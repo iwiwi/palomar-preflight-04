@@ -1,0 +1,16 @@
+name: Paper 08 mechanical preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@d066dabad07f4926a9cc6e51c0a69424d3305af0
+    with:
+      repository: iwiwi/algorithm-proofs
+      commit: f3b7a9d3f018e48d0df2c5686d80e007ea595016
+      pipeline_commit: d066dabad07f4926a9cc6e51c0a69424d3305af0
+      request_id: preflight008
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"08-Fully-dynamic-longest-increasing-subsequences-with-near-square-root-update-time/lean","comparator_config_path":"08-Fully-dynamic-longest-increasing-subsequences-with-near-square-root-update-time/lean/comparator.json","formalization_metadata_path":"08-Fully-dynamic-longest-increasing-subsequences-with-near-square-root-update-time/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'

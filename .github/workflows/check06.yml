@@ -1,0 +1,16 @@
+name: Paper 06 mechanical preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@d066dabad07f4926a9cc6e51c0a69424d3305af0
+    with:
+      repository: iwiwi/algorithm-proofs
+      commit: 651540e268ef16e144360cf28a8619cfb81f97a3
+      pipeline_commit: d066dabad07f4926a9cc6e51c0a69424d3305af0
+      request_id: preflight006
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"06-Optimal-Shellsort-gap-sequences-for-48-to-74-keys/lean","comparator_config_path":"06-Optimal-Shellsort-gap-sequences-for-48-to-74-keys/lean/comparator.json","formalization_metadata_path":"06-Optimal-Shellsort-gap-sequences-for-48-to-74-keys/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
