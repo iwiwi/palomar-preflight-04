@@ -1,0 +1,16 @@
+name: Paper 16 mechanical preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: iwiwi/algorithm-proofs
+      commit: fd359033b662b4830ad236258ac5db29879245ea
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: preflight016
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"16-Faster-min-sum-subset-convolution-by-sharing-rows/lean","comparator_config_path":"16-Faster-min-sum-subset-convolution-by-sharing-rows/lean/comparator.json","formalization_metadata_path":"16-Faster-min-sum-subset-convolution-by-sharing-rows/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'

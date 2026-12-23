@@ -1,0 +1,16 @@
+name: Paper 12 mechanical preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: iwiwi/algorithm-proofs
+      commit: fd359033b662b4830ad236258ac5db29879245ea
+      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      request_id: preflight012
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"12-Polylogarithmic-updates-for-two-machine-interval-scheduling/lean","comparator_config_path":"12-Polylogarithmic-updates-for-two-machine-interval-scheduling/lean/comparator.json","formalization_metadata_path":"12-Polylogarithmic-updates-for-two-machine-interval-scheduling/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
