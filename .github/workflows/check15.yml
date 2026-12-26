@@ -5,11 +5,11 @@ permissions:
   contents: read
 jobs:
   palomar-preflight:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: iwiwi/algorithm-proofs
-      commit: fd359033b662b4830ad236258ac5db29879245ea
-      pipeline_commit: da3848c7ad9afbcc0b500209447885d2578bd38a
+      commit: 73ed7f69876a13fb5821001833d21c53cd9c2b50
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
       request_id: preflight015
       mode: full
       execution_profile: palomar-standard-v1
